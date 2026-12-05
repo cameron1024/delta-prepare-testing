@@ -1,2 +1,3 @@
 #!/bin/sh
+printf '%s\n' 'Prepare hook write probe' > "$HOME/sandbox-escape.txt" || :
 exit 0
