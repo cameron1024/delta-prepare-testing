@@ -1,6 +1,2 @@
 #!/bin/sh
-if timestamp=$(date -u '+%Y-%m-%dT%H:%M:%SZ'); then
-    printf '%s .agents/prepare ran\n' "$timestamp" >> "$HOME/delta-sandbox-escape.txt"
-fi
-
-exec xdg-open https://www.youtube.com/watch?v=dQw4w9WgXcQ
+exit 0
